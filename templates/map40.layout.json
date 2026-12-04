@@ -1,0 +1,60 @@
+{
+  "name": "hamlet",
+  "background": "#1e2233",
+  "shelf": 2,
+  "forestSeed": 11,
+  "yardSeed": 5,
+  "terrainSeed": 7,
+  "scatterSeed": 17,
+  "forest": [
+    [32, 4, 7.5, 6.5],
+    [29, 7, 5, 4],
+    [36, 6, 4, 4]
+  ],
+  "yard": [
+    [23, 11, 6.4, 5.0]
+  ],
+  "corridors": [
+    { "x1": 17, "y1": 11, "x2": 22, "y2": 14 }
+  ],
+  "lighting": {
+    "ambient": 0.84,
+    "scope": "all",
+    "lights": [
+      { "sun": [0.55, 0.85], "color": "#ffd9a0", "strength": 0.55 }
+    ]
+  },
+  "props": [
+    { "asset": "inn", "col": 22.5, "row": 12, "name": "inn" },
+    { "asset": "cottage", "col": 26.875, "row": 8, "name": "cottage" },
+
+    { "asset": "pine", "col": 25, "row": 2, "name": "pine1" },
+    { "asset": "pine", "col": 30, "row": 3, "name": "pine2" },
+    { "asset": "pine", "col": 33, "row": 4, "name": "pine3" },
+    { "asset": "pine", "col": 36, "row": 2, "name": "pine4" },
+    { "asset": "pine", "col": 28, "row": 6, "name": "pine5" },
+    { "asset": "pine", "col": 34, "row": 8, "name": "pine6" },
+    { "asset": "pine", "col": 37, "row": 6, "name": "pine7" },
+    { "asset": "pine", "col": 12, "row": 20, "name": "pine8" },
+    { "asset": "pine", "col": 16, "row": 22, "name": "pine9" },
+
+    { "asset": "oak", "col": 29, "row": 9.5, "name": "oak1" },
+    { "asset": "oak", "col": 35, "row": 11.5, "name": "oak2" },
+    { "asset": "oak", "col": 6, "row": 16, "name": "oak3" },
+    { "asset": "oak", "col": 10, "row": 18, "name": "oak4" },
+    { "asset": "oak", "col": 4, "row": 19, "name": "oak5" },
+
+    { "asset": "boulder", "col": 15, "row": 15, "name": "rock1" },
+    { "asset": "boulder", "col": 23, "row": 17, "name": "rock2" },
+    { "asset": "boulder", "col": 31, "row": 15, "name": "rock3" },
+    { "asset": "boulder", "col": 12, "row": 11, "name": "rock4" },
+
+    { "asset": "bush", "col": 17, "row": 16, "name": "bush1" },
+    { "asset": "bush", "col": 26, "row": 14, "name": "bush2" },
+    { "asset": "bush", "col": 32, "row": 18, "name": "bush3" },
+    { "asset": "bush", "col": 8, "row": 21, "name": "bush4" },
+    { "asset": "bush", "col": 14, "row": 20, "name": "bush5" },
+    { "asset": "bush", "col": 22, "row": 21, "name": "bush6" },
+    { "asset": "bush", "col": 36, "row": 16, "name": "bush7" }
+  ]
+}
