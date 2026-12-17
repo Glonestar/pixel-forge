@@ -1,0 +1,75 @@
+{
+  "name": "wayfarer",
+  "size": [
+    320,
+    180
+  ],
+  "world": "forest",
+  "frames": 8,
+  "ms": 110,
+  "seed": 17,
+  "layers": [
+    {
+      "name": "arch",
+      "type": "sprite",
+      "key": "portal",
+      "at": [
+        242,
+        151
+      ],
+      "anchor": "feet"
+    },
+    {
+      "name": "cast_shadow",
+      "type": "paint",
+      "ops": [
+        [
+          "oval",
+          [
+            100,
+            151,
+            144,
+            156
+          ],
+          "#100e2877"
+        ],
+        [
+          "oval",
+          [
+            56,
+            151,
+            94,
+            155
+          ],
+          "#100e2877"
+        ]
+      ]
+    },
+    {
+      "name": "guide",
+      "type": "sprite",
+      "key": "ranger",
+      "at": [
+        122,
+        154
+      ],
+      "anchor": "feet"
+    },
+    {
+      "name": "companion",
+      "type": "sprite",
+      "key": "fox",
+      "at": [
+        74,
+        154
+      ],
+      "anchor": "feet"
+    },
+    {
+      "name": "wisps",
+      "type": "effect",
+      "key": "fireflies",
+      "count": 24
+    }
+  ]
+}

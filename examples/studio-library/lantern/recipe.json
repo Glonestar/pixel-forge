@@ -1,0 +1,20 @@
+{
+  "name": "lantern",
+  "size": [
+    32,
+    48
+  ],
+  "frames": 8,
+  "ms": 120,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "lantern",
+      "at": [
+        16,
+        48
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

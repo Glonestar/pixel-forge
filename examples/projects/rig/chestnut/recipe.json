@@ -1,0 +1,19 @@
+{
+  "name": "chestnut",
+  "size": [
+    104,
+    76
+  ],
+  "frames": 12,
+  "ms": 75,
+  "anchor": [
+    52,
+    74
+  ],
+  "layers": [
+    {
+      "type": "rig",
+      "preset": "quadruped"
+    }
+  ]
+}

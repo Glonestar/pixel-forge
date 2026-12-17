@@ -594,7 +594,22 @@ def main():
                     help="tile edge for --scene-map (default: 16)")
     ap.add_argument("--list", action="store_true", help="list registered monsters and exit")
     ap.add_argument("--check", action="store_true", help="verify dependencies and exit")
+    ap.add_argument('--studio', metavar='NAME|FILE.json', help='v2: list, all, preset(s) or layered JSON recipe')
+    ap.add_argument('--size', help='studio canvas e.g. 320x180')
+    ap.add_argument('--seed', type=int, help='studio random seed')
+    ap.add_argument('--frames', type=int, help='studio loop frame count')
+    ap.add_argument('--palette-from', help='studio: remap to dominant colours from a PNG')
+    ap.add_argument('--project', metavar='STYLE.json', help='use project-owned designs and style rules')
+    ap.add_argument('--normal-map', action='store_true', help='export a normal map of the first frame')
     args = ap.parse_args()
+    if args.project and not args.studio:
+        ap.error('--project requires --studio <recipe.json>')
+    if args.studio is not None:
+        import studio
+        try:
+            return studio.run(args)
+        except (ValueError, TypeError, KeyError, IndexError, OSError) as exc:
+            ap.error(f'studio: {exc}')
 
     for extra in args.extra:
         load_extra(extra)

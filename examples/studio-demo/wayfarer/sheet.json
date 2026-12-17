@@ -1,0 +1,80 @@
+{
+  "image": "sheet.png",
+  "anchor": [
+    160,
+    180
+  ],
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    },
+    {
+      "x": 320,
+      "y": 0,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    },
+    {
+      "x": 640,
+      "y": 0,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    },
+    {
+      "x": 0,
+      "y": 180,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    },
+    {
+      "x": 320,
+      "y": 180,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    },
+    {
+      "x": 640,
+      "y": 180,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    },
+    {
+      "x": 0,
+      "y": 360,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    },
+    {
+      "x": 320,
+      "y": 360,
+      "w": 320,
+      "h": 180,
+      "ms": 110
+    }
+  ],
+  "first_frame_bottom_to_top": [
+    "layers/00_morning.png",
+    "layers/01_grove.png",
+    "layers/02_lightshafts.png",
+    "layers/03_roots.png",
+    "layers/04_trail.png",
+    "layers/05_ferns.png",
+    "layers/06_pollen.png",
+    "layers/07_arch.png",
+    "layers/08_cast_shadow.png",
+    "layers/09_guide.png",
+    "layers/10_companion.png",
+    "layers/11_wisps.png"
+  ],
+  "warnings": []
+}

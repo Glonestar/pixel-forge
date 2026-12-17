@@ -1,5 +1,15 @@
 # CHANGELOG
 
+## 3.0.0 · 项目优先
+
+- [独立档案](reference/project.md)：每项目独立图形、色板和动作；默认禁用预设成品，可显式放行。新增质量报告及透明轮廓近似度对比。
+- [光照与环境](reference/env.md)、[骨骼与 IK](reference/rig.md)、[模块化建筑](reference/arch.md) 由 Studio 统一导出。
+- [离线编辑器](editor/README.md) 支持图层、绘制、帧动画和 Studio 逐帧网格配方。保留 2.0 CLI；首帧分层重建环境处理前图像。
+
+## 2.0.0 · Studio
+
+新增 `--studio` 独立工作路径；保留经典 CLI。8 套分层地景、11 款透明素材、5 类粒子、PNG 横条导入、逐点网格和矢量式像素笔刷、九切、部件转轴与位移、参考 PNG 配色、图集/首帧图层/GIF/画廊导出。见 [手册](reference/studio.md)、[示例](templates/studio/showcase.json)、[回归测试](tests/test_studio.py)。
+
 ## 1.8.0
 
 把地图从"一张 numpy 拼贴图"升级成**分层场景清单**：本技能出素材与清单，pixelbolt 合成。

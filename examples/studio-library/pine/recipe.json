@@ -1,0 +1,20 @@
+{
+  "name": "pine",
+  "size": [
+    64,
+    96
+  ],
+  "frames": 1,
+  "ms": 1000,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "pine",
+      "at": [
+        32,
+        96
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "courier",
+  "size": [
+    108,
+    112
+  ],
+  "frames": 12,
+  "ms": 75,
+  "anchor": [
+    54,
+    110
+  ],
+  "layers": [
+    {
+      "type": "rig",
+      "preset": "mounted",
+      "colors": {
+        "cloth": "#583678",
+        "trim": "#965075",
+        "edge": "#ffc6ae",
+        "scarf": "#d66734"
+      }
+    }
+  ]
+}

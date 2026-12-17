@@ -1,0 +1,27 @@
+{
+  "name": "solstice",
+  "size": [
+    320,
+    180
+  ],
+  "world": "forest",
+  "seed": 43,
+  "frames": 16,
+  "ms": 180,
+  "environment": {
+    "cycle": true,
+    "season": "winter",
+    "plants": [
+      {
+        "at": [
+          19,
+          164
+        ],
+        "width": 57,
+        "height": 23,
+        "count": 95,
+        "wind": 6
+      }
+    ]
+  }
+}

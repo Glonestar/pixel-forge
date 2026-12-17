@@ -1,0 +1,23 @@
+[
+ {"name":"wayfarer","size":[320,180],"world":"forest","frames":8,"ms":110,"seed":17,"layers":[
+  {"name":"arch","type":"sprite","key":"portal","at":[242,151],"anchor":"feet"},
+  {"name":"cast_shadow","type":"paint","ops":[["oval",[100,151,144,156],"#100e2877"],["oval",[56,151,94,155],"#100e2877"]]},
+  {"name":"guide","type":"sprite","key":"ranger","at":[122,154],"anchor":"feet"},
+  {"name":"companion","type":"sprite","key":"fox","at":[74,154],"anchor":"feet"},
+  {"name":"wisps","type":"effect","key":"fireflies","count":24}
+ ]},
+ {"name":"relay","world":"city","size":[320,180],"frames":12,"ms":90,"layers":[
+  {"type":"paint","ops":[["oval",[75,154,128,158],"#0d0d2ec0"],["line",[91,155,108,155],"#53c9ef"],["line",[96,158,103,158],"#2d82b6"],["line",[95,162,112,162],"#3489b2"]]},
+  {"type":"sprite","key":"robot","at":[99,142],"anchor":"feet","motion":[[0,0],[4,-5],[0,-8],[-4,-5]]},
+  {"type":"effect","key":"rain","count":64}
+ ]},
+ {"name":"satchel","size":[204,64],"frames":8,"layers":[
+  {"type":"nine","size":[204,64],"border":16},
+  {"type":"sprite","key":"coin","anchor":"center","at":[41,32]},
+  {"type":"sprite","key":"crystal","anchor":"center","at":[102,32]},
+  {"type":"sprite","key":"lantern","anchor":"center","at":[163,32],"angles":[-9,9],"pivot":[16,5]}
+ ]},
+ {"name":"heart","size":[16,16],"frames":6,"ms":150,"anchor":[8,8],"layers":[
+  {"type":"grid","anchor":"center","at":[8,8],"motion":[[0,0],[0,-1]],"outline":"#321a38","colors":{"r":"#d03755","s":"#90294b","h":"#ff8980","w":"#ffedbb"},"rows":["..hhh...hh...",".hwwrh.hrrh..","hwrrrrhrrrrh.","hwrrrrrrrrrs.","hrrrrrrrrrrs.",".rrrrrrrrss..","..rrrrrrss...","...rrrrss....","....rrss.....",".....ss......"]}
+ ]}
+]

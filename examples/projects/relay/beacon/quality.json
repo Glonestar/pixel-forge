@@ -1,0 +1,31 @@
+{
+  "project": "relay",
+  "first": {
+    "colors": 7,
+    "dominant": [
+      "#201b42",
+      "#53488c",
+      "#9665d6",
+      "#5f9fb8",
+      "#caf4ef",
+      "#f8794b",
+      "#fffcca"
+    ],
+    "mean_token_distance": 0.0
+  },
+  "references": [],
+  "shape_matches": [],
+  "unique_frames": 5,
+  "frame_delta": [
+    0.0125,
+    0.0125,
+    0.0125,
+    0.0125,
+    0.0125,
+    0.0125,
+    0.0125,
+    0.0125
+  ],
+  "floor_drift": 0,
+  "alerts": []
+}

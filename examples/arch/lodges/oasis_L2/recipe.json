@@ -1,0 +1,15 @@
+{
+  "name": "oasis_L2",
+  "seed": 17,
+  "size": [
+    128,
+    128
+  ],
+  "layers": [
+    {
+      "type": "architecture",
+      "style": "oasis",
+      "level": 2
+    }
+  ]
+}

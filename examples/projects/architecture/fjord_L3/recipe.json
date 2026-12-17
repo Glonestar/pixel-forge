@@ -1,0 +1,15 @@
+{
+  "name": "fjord_L3",
+  "seed": 17,
+  "size": [
+    128,
+    128
+  ],
+  "layers": [
+    {
+      "type": "architecture",
+      "style": "fjord",
+      "level": 3
+    }
+  ]
+}

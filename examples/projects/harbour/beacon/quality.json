@@ -1,0 +1,26 @@
+{
+  "project": "harbour",
+  "first": {
+    "colors": 2,
+    "dominant": [
+      "#29506a",
+      "#f8df9c"
+    ],
+    "mean_token_distance": 0.0
+  },
+  "references": [],
+  "shape_matches": [],
+  "unique_frames": 4,
+  "frame_delta": [
+    0.0,
+    0.01172,
+    0.0,
+    0.00781,
+    0.0,
+    0.00391,
+    0.0,
+    0.01562
+  ],
+  "floor_drift": 0,
+  "alerts": []
+}

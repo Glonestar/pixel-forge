@@ -1,0 +1,236 @@
+{
+  "name": "embers",
+  "normal_map": true,
+  "world": "forest",
+  "size": [
+    320,
+    180
+  ],
+  "seed": 43,
+  "frames": 12,
+  "ms": 110,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "inn",
+      "at": [
+        74,
+        146
+      ],
+      "anchor": "feet"
+    },
+    {
+      "type": "sprite",
+      "key": "ranger",
+      "at": [
+        175,
+        146
+      ],
+      "anchor": "feet"
+    },
+    {
+      "type": "paint",
+      "ops": [
+        [
+          "line",
+          [
+            203,
+            144,
+            219,
+            141
+          ],
+          "#361723",
+          4
+        ],
+        [
+          "line",
+          [
+            201,
+            141,
+            219,
+            144
+          ],
+          "#5b2f2b",
+          4
+        ],
+        [
+          "line",
+          [
+            202,
+            140,
+            219,
+            143
+          ],
+          "#ca7136",
+          1
+        ]
+      ]
+    }
+  ],
+  "environment": {
+    "time": "night",
+    "season": "autumn",
+    "ambient": "#c3d3ef",
+    "shadows": [
+      {
+        "ellipse": [
+          18,
+          141,
+          139,
+          149
+        ]
+      },
+      {
+        "polygon": [
+          [
+            165,
+            144
+          ],
+          [
+            189,
+            144
+          ],
+          [
+            142,
+            152
+          ],
+          [
+            121,
+            151
+          ]
+        ]
+      }
+    ],
+    "lights": [
+      {
+        "at": [
+          211,
+          132
+        ],
+        "radius": 67,
+        "power": 0.98,
+        "flicker": 0.18,
+        "color": "#ff8c34",
+        "steps": 18
+      },
+      {
+        "at": [
+          74,
+          120
+        ],
+        "radius": 61,
+        "color": "#ffc767",
+        "power": 0.65,
+        "steps": 14
+      },
+      {
+        "at": [
+          251,
+          95
+        ],
+        "color": "#6eeaff",
+        "radius": 33,
+        "power": 0.65,
+        "motion": [
+          [
+            0,
+            0
+          ],
+          [
+            11,
+            -6
+          ],
+          [
+            8,
+            3
+          ]
+        ]
+      }
+    ],
+    "blockers": [
+      [
+        [
+          170,
+          114
+        ],
+        [
+          178,
+          107
+        ],
+        [
+          184,
+          114
+        ],
+        [
+          182,
+          141
+        ],
+        [
+          171,
+          141
+        ]
+      ]
+    ],
+    "plants": [
+      {
+        "at": [
+          0,
+          148
+        ],
+        "width": 55,
+        "height": 16,
+        "count": 80,
+        "flower": "#feb678"
+      },
+      {
+        "at": [
+          267,
+          150
+        ],
+        "width": 53,
+        "height": 17,
+        "count": 88
+      }
+    ],
+    "effects": [
+      {
+        "type": "smoke",
+        "at": [
+          100,
+          61
+        ],
+        "height": 52,
+        "width": 12,
+        "wind": 21,
+        "count": 22
+      },
+      {
+        "type": "fire",
+        "at": [
+          211,
+          141
+        ],
+        "height": 32,
+        "count": 56,
+        "wind": 3
+      },
+      {
+        "type": "magic",
+        "at": [
+          254,
+          92
+        ],
+        "height": 25,
+        "width": 34,
+        "count": 22
+      }
+    ],
+    "water": {
+      "y": 152,
+      "wave": 5,
+      "glint": "#50687a",
+      "mix": 0.61,
+      "stretch": 2.1
+    }
+  }
+}

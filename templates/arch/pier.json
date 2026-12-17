@@ -1,0 +1,4 @@
+[
+ {"name":"pier_1","size":[96,80],"layers":[{"type":"architecture","blueprint":"pier.blueprint.json","level":1}]},
+ {"name":"pier_2","size":[96,80],"layers":[{"type":"architecture","blueprint":"pier.blueprint.json","level":2}]}
+]

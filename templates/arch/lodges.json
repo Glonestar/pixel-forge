@@ -1,0 +1,11 @@
+[
+  {"name": "fjord_L1", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "fjord", "level": 1}]},
+  {"name": "fjord_L2", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "fjord", "level": 2}]},
+  {"name": "fjord_L3", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "fjord", "level": 3}]},
+  {"name": "oasis_L1", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "oasis", "level": 1}]},
+  {"name": "oasis_L2", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "oasis", "level": 2}]},
+  {"name": "oasis_L3", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "oasis", "level": 3}]},
+  {"name": "orbital_L1", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "orbital", "level": 1}]},
+  {"name": "orbital_L2", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "orbital", "level": 2}]},
+  {"name": "orbital_L3", "seed": 17, "size": [128, 128], "layers": [{"type": "architecture", "style": "orbital", "level": 3}]}
+]
