@@ -1,0 +1,20 @@
+{
+  "name": "coin",
+  "size": [
+    32,
+    32
+  ],
+  "frames": 8,
+  "ms": 90,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "coin",
+      "at": [
+        16,
+        32
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

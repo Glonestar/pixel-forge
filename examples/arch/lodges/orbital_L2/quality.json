@@ -1,0 +1,23 @@
+{
+  "project": null,
+  "first": {
+    "colors": 13,
+    "dominant": [
+      "#20182d",
+      "#323762",
+      "#7996c3",
+      "#456094",
+      "#d3e5f7",
+      "#7d50a0",
+      "#38f7f7"
+    ]
+  },
+  "references": [],
+  "shape_matches": [],
+  "unique_frames": 1,
+  "frame_delta": [
+    0.0
+  ],
+  "floor_drift": 0,
+  "alerts": []
+}

@@ -1,0 +1,27 @@
+{
+  "image": "sheet.png",
+  "anchor": [
+    160,
+    180
+  ],
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 320,
+      "h": 180,
+      "ms": 120
+    }
+  ],
+  "first_frame_bottom_to_top": [
+    "layers/00_arctic.png",
+    "layers/01_aurora.png",
+    "layers/02_range.png",
+    "layers/03_firs.png",
+    "layers/04_drifts.png",
+    "layers/05_lodge.png",
+    "layers/06_pines.png",
+    "layers/07_flakes.png"
+  ],
+  "warnings": []
+}

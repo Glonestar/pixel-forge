@@ -1,0 +1,65 @@
+{
+  "name": "beacon",
+  "frames": 8,
+  "ms": 120,
+  "layers": [
+    {
+      "type": "grid",
+      "at": [
+        1,
+        1
+      ],
+      "colors": {
+        "x": "#29506a",
+        "o": "#f8df9c"
+      },
+      "rows": [
+        "......x.......",
+        ".....xxx......",
+        "....xxxxx.....",
+        "...xxxxxxx....",
+        "....xooox.....",
+        "....xooox.....",
+        "...xxxxxxx....",
+        "....xooox.....",
+        "....xooox.....",
+        "...xxxxxxx....",
+        "...xooooox....",
+        "...xoxxoox....",
+        "..xxxxxxxxx...",
+        "xxxxxxxxxxxxxx"
+      ],
+      "name": "body"
+    },
+    {
+      "type": "grid",
+      "at": [
+        1,
+        5
+      ],
+      "colors": {
+        "o": "#f8df9c"
+      },
+      "frames_rows": [
+        [
+          "oo........oo.."
+        ],
+        [
+          "o..........oo."
+        ],
+        [
+          "............o."
+        ],
+        [
+          ".............."
+        ]
+      ],
+      "name": "signal"
+    }
+  ],
+  "size": [
+    16,
+    16
+  ],
+  "project_id": "harbour"
+}

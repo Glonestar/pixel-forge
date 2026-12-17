@@ -1,0 +1,20 @@
+{
+  "name": "panel",
+  "size": [
+    128,
+    64
+  ],
+  "frames": 1,
+  "ms": 1000,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "panel",
+      "at": [
+        64,
+        64
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

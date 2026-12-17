@@ -1,0 +1,53 @@
+{
+  "name": "satchel",
+  "size": [
+    204,
+    64
+  ],
+  "frames": 8,
+  "layers": [
+    {
+      "type": "nine",
+      "size": [
+        204,
+        64
+      ],
+      "border": 16
+    },
+    {
+      "type": "sprite",
+      "key": "coin",
+      "anchor": "center",
+      "at": [
+        41,
+        32
+      ]
+    },
+    {
+      "type": "sprite",
+      "key": "crystal",
+      "anchor": "center",
+      "at": [
+        102,
+        32
+      ]
+    },
+    {
+      "type": "sprite",
+      "key": "lantern",
+      "anchor": "center",
+      "at": [
+        163,
+        32
+      ],
+      "angles": [
+        -9,
+        9
+      ],
+      "pivot": [
+        16,
+        5
+      ]
+    }
+  ]
+}

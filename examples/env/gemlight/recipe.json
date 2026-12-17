@@ -1,0 +1,64 @@
+{
+  "name": "gemlight",
+  "size": [
+    72,
+    72
+  ],
+  "frames": 12,
+  "ms": 100,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "crystal",
+      "at": [
+        36,
+        36
+      ],
+      "anchor": "center"
+    }
+  ],
+  "environment": {
+    "ambient": "#6668aa",
+    "lights": [
+      {
+        "at": [
+          36,
+          36
+        ],
+        "radius": 36,
+        "power": 2,
+        "color": "#ff91de",
+        "motion": [
+          [
+            -20,
+            0
+          ],
+          [
+            0,
+            -20
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            0,
+            20
+          ]
+        ]
+      }
+    ],
+    "effects": [
+      {
+        "type": "magic",
+        "at": [
+          36,
+          36
+        ],
+        "width": 29,
+        "height": 32,
+        "count": 15
+      }
+    ]
+  }
+}

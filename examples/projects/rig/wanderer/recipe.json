@@ -1,0 +1,20 @@
+{
+  "name": "wanderer",
+  "size": [
+    64,
+    72
+  ],
+  "frames": 8,
+  "ms": 100,
+  "anchor": [
+    32,
+    70
+  ],
+  "layers": [
+    {
+      "type": "rig",
+      "preset": "human",
+      "action": "walk"
+    }
+  ]
+}

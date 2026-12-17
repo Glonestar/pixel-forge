@@ -1,0 +1,20 @@
+{
+  "name": "fox",
+  "size": [
+    56,
+    40
+  ],
+  "frames": 8,
+  "ms": 120,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "fox",
+      "at": [
+        28,
+        40
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

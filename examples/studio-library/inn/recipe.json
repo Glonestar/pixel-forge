@@ -1,0 +1,20 @@
+{
+  "name": "inn",
+  "size": [
+    112,
+    104
+  ],
+  "frames": 1,
+  "ms": 1000,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "inn",
+      "at": [
+        56,
+        104
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

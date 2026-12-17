@@ -1,0 +1,52 @@
+{
+  "name": "heart",
+  "size": [
+    16,
+    16
+  ],
+  "frames": 6,
+  "ms": 150,
+  "anchor": [
+    8,
+    8
+  ],
+  "layers": [
+    {
+      "type": "grid",
+      "anchor": "center",
+      "at": [
+        8,
+        8
+      ],
+      "motion": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "outline": "#321a38",
+      "colors": {
+        "r": "#d03755",
+        "s": "#90294b",
+        "h": "#ff8980",
+        "w": "#ffedbb"
+      },
+      "rows": [
+        "..hhh...hh...",
+        ".hwwrh.hrrh..",
+        "hwrrrrhrrrrh.",
+        "hwrrrrrrrrrs.",
+        "hrrrrrrrrrrs.",
+        ".rrrrrrrrss..",
+        "..rrrrrrss...",
+        "...rrrrss....",
+        "....rrss.....",
+        ".....ss......"
+      ]
+    }
+  ]
+}

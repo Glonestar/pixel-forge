@@ -1,0 +1,20 @@
+{
+  "name": "ranger",
+  "size": [
+    48,
+    56
+  ],
+  "frames": 8,
+  "ms": 95,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "ranger",
+      "at": [
+        24,
+        56
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

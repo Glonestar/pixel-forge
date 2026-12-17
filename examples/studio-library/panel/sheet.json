@@ -1,0 +1,20 @@
+{
+  "image": "sheet.png",
+  "anchor": [
+    64,
+    64
+  ],
+  "frames": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 128,
+      "h": 64,
+      "ms": 1000
+    }
+  ],
+  "first_frame_bottom_to_top": [
+    "layers/00_layer_0.png"
+  ],
+  "warnings": []
+}

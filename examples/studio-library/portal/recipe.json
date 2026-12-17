@@ -1,0 +1,20 @@
+{
+  "name": "portal",
+  "size": [
+    72,
+    88
+  ],
+  "frames": 12,
+  "ms": 90,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "portal",
+      "at": [
+        36,
+        88
+      ],
+      "anchor": "feet"
+    }
+  ]
+}

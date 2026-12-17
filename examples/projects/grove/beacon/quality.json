@@ -1,0 +1,30 @@
+{
+  "project": "grove",
+  "first": {
+    "colors": 6,
+    "dominant": [
+      "#206661",
+      "#1b2737",
+      "#ffe692",
+      "#5fb97d",
+      "#e2813d",
+      "#fff9d3"
+    ],
+    "mean_token_distance": 0.0
+  },
+  "references": [],
+  "shape_matches": [],
+  "unique_frames": 6,
+  "frame_delta": [
+    0.0,
+    0.01519,
+    0.01562,
+    0.01172,
+    0.01172,
+    0.01476,
+    0.01519,
+    0.01172
+  ],
+  "floor_drift": 0,
+  "alerts": []
+}

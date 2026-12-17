@@ -1,0 +1,20 @@
+{
+  "name": "crystal",
+  "size": [
+    40,
+    48
+  ],
+  "frames": 8,
+  "ms": 110,
+  "layers": [
+    {
+      "type": "sprite",
+      "key": "crystal",
+      "at": [
+        20,
+        48
+      ],
+      "anchor": "feet"
+    }
+  ]
+}
